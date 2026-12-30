@@ -8,7 +8,7 @@ A USB remote with a display. Its role is to trigger a rsync backup after pressin
 
 ### Why
 
-Personally I'm using this to trigger a backup from my home server to an external drive on the go, without needing to power on another computer. I know this could also be achieved by making a script to start a backup directly when plugging an external drive, but I wanted to get some data and also a clear confirmation that rsync was done and my drive unmounted before actually unplugging it, so I came to this solution ! 
+I'm using this to trigger a backup from my home server to an external drive on the go, without needing to power on another computer. I know this could also be achieved by making a script to start a backup directly when plugging an external drive, but I wanted to get some data and also a clear confirmation that rsync was done and my drive unmounted before actually unplugging it, so I came to this solution ! 
 
 ### How
 
