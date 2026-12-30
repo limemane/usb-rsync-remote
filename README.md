@@ -14,6 +14,7 @@ I'm using this to trigger a backup from my home server to an external drive on t
 
 A light Python script has to run on the computer where the remote is plugged.
 When the USB remote button is pressed, a serial command is sent to the computer.
+
 As soon as the command is read by the Python script, it starts the bash script containing the rsync command of your choice, and rsync logs are then formatted and sent to the USB remote.
 
 ### Hardware involved
@@ -57,6 +58,7 @@ You can also download and run the setup script `setup-host.sh` (no need to clone
 This script is intended for Debian familly OS and has been succefully tested on :
 - Debian 13
 - Proxmox 9
+
 Might also work (but has not been tested) on :
 - Mint
 - Ubuntu
@@ -76,4 +78,5 @@ If you don't want to run AI generated code on your server, please follow the man
 # AI disclosure
 
 AI (Qwen running on local hardware) has only been used to implement the auto-installation script.
+
 AI has NOT been used and will NOT be used in any other part of this project.
